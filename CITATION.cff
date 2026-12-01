@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it using the metadata below."
-title: "Code for: When to Ask and When to Refer: Fairness-Audited Reinforcement Learning for Depression Screening"
+title: "Code for: When to Ask and When to Refer: Fairness-Aware Reinforcement Learning for Depression Screening"
 type: software
 authors:
   - family-names: "Feoh"

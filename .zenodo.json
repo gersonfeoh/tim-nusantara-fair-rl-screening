@@ -1,7 +1,7 @@
 {
-  "title": "Code for: When to Ask and When to Refer: Fairness-Audited Reinforcement Learning for Depression Screening",
+  "title": "Code for: When to Ask and When to Refer: Fairness-Aware Reinforcement Learning for Depression Screening",
   "upload_type": "software",
-  "description": "Colab notebooks and result files for a simulation study in which a tabular Q-learning agent decides, step by step, whether to stop, ask one more item, or refer a respondent to a counselor in depression screening, with a fairness audit across age groups. Data come from the Open-Source Psychometrics Project and are not redistributed.",
+  "description": "Colab notebooks and result files for a simulation study in which a tabular Q-learning agent decides, step by step, whether to stop, ask one more item, or refer a respondent to a counselor in depression screening, with an age-group fairness limit in policy selection and a fairness audit by age and gender. Data come from the Open-Source Psychometrics Project and are not redistributed.",
   "creators": [
     {
       "name": "Feoh, Gerson",

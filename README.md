@@ -1,6 +1,6 @@
-# When to Ask and When to Refer: code for a fairness-audited Q-learning agent for depression screening
+# When to Ask and When to Refer: code for a fairness-aware Q-learning agent for depression screening
 
-Code and result files for the manuscript "When to Ask and When to Refer: Fairness-Audited Reinforcement Learning for Depression Screening" (Tim Nusantara, Doctoral Program in Information Systems, Universitas Komputer Indonesia). The manuscript is being prepared for Jurnal Sinkron. Link to the published paper: [to be added after publication].
+Code and result files for the manuscript "When to Ask and When to Refer: Fairness-Aware Reinforcement Learning for Depression Screening" (Tim Nusantara, Doctoral Program in Information Systems, Universitas Komputer Indonesia). The manuscript is being prepared for Jurnal Sinkron. Link to the published paper: [to be added after publication].
 
 Archived release (v1.0.1): [https://doi.org/10.5281/zenodo.24536284](https://doi.org/10.5281/zenodo.24536284). Previous release (v1.0.0): [https://doi.org/10.5281/zenodo.24500109](https://doi.org/10.5281/zenodo.24500109). All versions: [https://doi.org/10.5281/zenodo.24500108](https://doi.org/10.5281/zenodo.24500108).
 
@@ -84,7 +84,7 @@ Package versions recorded by the audit notebook in its Colab CPU run: Python 3.1
 1. The reference label is a score band from 14 DASS-42 items, not a clinical diagnosis, and it shares items with the inputs the agent can request.
 2. The counselor is assumed to be always right in the simulation.
 3. All data come from one open archive of voluntary online respondents; no external validation was done.
-4. The age limit did not change which policy was selected, so fairness was audited and not enforced.
+4. The age limit was part of policy selection but did not change which policy was selected, so in practice fairness was audited rather than enforced.
 
 ## Ringkasan dalam bahasa Indonesia
 
